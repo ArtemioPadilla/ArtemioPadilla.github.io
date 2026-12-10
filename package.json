@@ -10,6 +10,7 @@
     "validate:cv": "npx tsx scripts/validate-cv.ts --check",
     "format:cv": "npx prettier --write src/content/cv/cv-data.json",
     "prepare:cv-release": "npx tsx scripts/update-cv-metadata.ts",
+    "export:cv-pdfs": "npx tsx scripts/export-cv-pdfs.ts",
     "validate:graph": "npx tsx scripts/validate-graph.ts --check",
     "astro": "astro"
   },

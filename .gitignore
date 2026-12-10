@@ -29,3 +29,6 @@ Thumbs.db
 # Debug
 *.log
 firebase-debug.log
+
+# Local CV PDF exports (npm run export:cv-pdfs)
+cv-pdfs/

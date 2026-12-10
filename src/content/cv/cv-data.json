@@ -8,8 +8,9 @@
     "title": "AI Systems Architect",
     "location": "Mexico City",
     "contact": {
-      "phone": "55-6047-6808",
+      "phone": "+52 55 6047 6808",
       "email": "artemiopadilla@gmail.com",
+      "website": "https://artemiop.com",
       "linkedin": "https://www.linkedin.com/in/artemiop/",
       "github": "https://github.com/ArtemioPadilla",
       "orcid": "https://orcid.org/0000-0001-6585-2501",
@@ -19,6 +20,7 @@
     "profileImage": "https://avatars.githubusercontent.com/u/58867702?s=400&u=d7a94bffbddcf21bb4ae8b3cec7cdce4c43e4836&v=4",
     "summary": {
       "brief": "I'm a Mexican engineer who designs AI systems and the platforms that keep them reliable in production.",
+      "resume": "AI Systems Architect with 4+ years taking machine learning and generative AI from prototype to production in financial services and digital marketplaces. At the AWS GenAI Innovation Center (LATAM), I architect agentic systems on Bedrock AgentCore and Strands, plus the evaluation platforms that gate their releases. Before AWS, I led the productionization of 9 analytical models (collections scoring, loan estimation) at Círculo de Crédito, cutting deployment time from 2+ quarters to under one. M.Sc. in Applied AI (Tec de Monterrey) and a physics background in nanoscience research.",
       "tagline": "From atomic force microscopy to autonomous agents: I've scaled from nanometers to production AI.",
       "full": "With a background in nanoscience research (STM/AFM/Raman spectroscopy) and a peer-reviewed publication, I learned the discipline of working at 10⁻⁹ meters in ultra-high vacuum. Today, I apply the same rigor to AI systems—designing agentic architectures that scale reliably from prototype to production.",
       "connection": "The connection? Both are exercises in complex systems—obsessive care with signal-to-noise ratios, drift compensation, and reproducibility. Debugging a non-deterministic agent in production feels like aligning a scanning tunneling microscope, except the emergent behavior is the system's and not the instrument's.",
@@ -43,38 +45,47 @@
       "current": true,
       "highlights": [
         {
-          "text": "GenAI Innovation Center — LATAM: architect and deliver production generative AI systems for enterprise customers on a rapid 45-day POC-to-production model",
-          "metrics": {},
-          "priority": 1
-        },
-        {
           "text": "Tech lead and sole architect on one of three consecutive enterprise engagements across financial services and automotive marketplaces, architect on the other two — all three launched to production",
-          "metrics": { "engagements": 3, "productionLaunches": 3 },
-          "priority": 2
-        },
-        {
-          "text": "Took a WhatsApp agentic assistant for consumer vehicle listings from kickoff to live in 6 weeks for a Brazilian marketplace — as the only engineer who knew the underlying reusable asset, then enabled the rest of the team to work on it autonomously",
-          "metrics": { "timeToLaunch": "6 weeks" },
-          "priority": 3
+          "metrics": {
+            "engagements": 3,
+            "productionLaunches": 3
+          },
+          "priority": 1
         },
         {
           "text": "Built an agentic evaluation platform into a bank's CI/CD, refactoring it onto Bedrock AgentCore evaluations to cut client total cost of ownership, and adding custom invokers plus statistical variance analysis on agent user journeys",
           "metrics": {},
-          "priority": 4
+          "priority": 2
         },
         {
           "text": "Delivered the agentic auto-scheduler infrastructure and backend for a Mexican financial institution's vehicle marketplace using Bedrock AgentCore, Strands, and end-to-end Terraform IaC; delivery quality earned the team a Leadership Principle award",
           "metrics": {},
-          "priority": 5
+          "priority": 3
+        },
+        {
+          "text": "Took a WhatsApp agentic assistant for consumer vehicle listings from kickoff to live in 6 weeks for a Brazilian marketplace — as the only engineer who knew the underlying reusable asset, then enabled the rest of the team to work on it autonomously",
+          "metrics": {
+            "timeToLaunch": "6 weeks"
+          },
+          "priority": 4
         },
         {
           "text": "Co-built Easy AWS Slides, a ProServe-wide reusable asset that generates customer-ready decks from a context brief; championed to 14 VPs and Directors by a Principal Technologist and featured in an internal Broadcast video",
-          "metrics": { "leadersReached": 14 },
+          "metrics": {
+            "leadersReached": 14
+          },
+          "priority": 5
+        },
+        {
+          "text": "GenAI Innovation Center — LATAM: architect and deliver production generative AI systems for enterprise customers on a rapid 45-day POC-to-production model",
+          "metrics": {},
           "priority": 6
         },
         {
           "text": "Speaker at two internal Tech Exchange sessions on the Intelligent Document Processing accelerator and the agentic WhatsApp reusable asset, driving cross-team adoption of both",
-          "metrics": { "sessions": 2 },
+          "metrics": {
+            "sessions": 2
+          },
           "priority": 7
         }
       ]
@@ -230,7 +241,8 @@
           "text": "Advocated for students via committee participation, review of faculty CVs and demo classes, and transparent communication on administrative processes",
           "metrics": {}
         }
-      ]
+      ],
+      "earlyCareer": true
     },
     {
       "id": "appen-search",
@@ -310,7 +322,8 @@
           "text": "Supported administrative operations and client communications",
           "metrics": {}
         }
-      ]
+      ],
+      "earlyCareer": true
     },
     {
       "id": "tutor",
@@ -332,7 +345,8 @@
           "text": "Helped students improve their grades and prepare for university entrance exams",
           "metrics": {}
         }
-      ]
+      ],
+      "earlyCareer": true
     },
     {
       "id": "technician",
@@ -354,7 +368,8 @@
           "text": "Built custom PC systems and provided technical consulting to individual clients",
           "metrics": {}
         }
-      ]
+      ],
+      "earlyCareer": true
     }
   ],
   "projects": [
@@ -394,7 +409,8 @@
       "startDate": "2024-09",
       "endDate": "2026-12",
       "gpa": null,
-      "coursework": "Data Science and Analytics, Artificial Intelligence and Machine Learning (AI&ML), Internet of Things and Sensor Networks (IoT), Data Visualization, Machine Learning Operations (MLOps), Software Analysis, Design, and Development, Disruptive Strategy and Digital Transformation, Autonomous Navigation"
+      "coursework": "Data Science and Analytics, Artificial Intelligence and Machine Learning (AI&ML), Internet of Things and Sensor Networks (IoT), Data Visualization, Machine Learning Operations (MLOps), Software Analysis, Design, and Development, Disruptive Strategy and Digital Transformation, Autonomous Navigation",
+      "achievement": "Completed four Advanced Specialization Certificates along the way: AI & Machine Learning, Data Science, Data Visualization, and IoT & Sensor Networks"
     },
     {
       "degree": "Bachelor's Degree in Data Science",
@@ -419,7 +435,8 @@
       "endDate": "2013",
       "gpa": null,
       "coursework": null,
-      "achievement": "First place of my generation"
+      "achievement": "First place of my generation",
+      "showInPdf": false
     }
   ],
   "certifications": [
@@ -429,7 +446,8 @@
       "date": "2025-04",
       "credentialId": "140696909",
       "expirationDate": "2030-04",
-      "type": "High Specialty Certificate"
+      "type": "High Specialty Certificate",
+      "showInPdf": false
     },
     {
       "name": "Certificado de Alta Especialidad: Visualización de datos",
@@ -437,7 +455,8 @@
       "date": "2025-04",
       "credentialId": "140697173",
       "expirationDate": "2030-04",
-      "type": "High Specialty Certificate"
+      "type": "High Specialty Certificate",
+      "showInPdf": false
     },
     {
       "name": "Certificado de Alta Especialidad: Ciencia de datos",
@@ -445,7 +464,8 @@
       "date": "2024-12",
       "credentialId": "126396150",
       "expirationDate": "2027-12",
-      "type": "High Specialty Certificate"
+      "type": "High Specialty Certificate",
+      "showInPdf": false
     },
     {
       "name": "Certificado de Alta Especialidad: Internet de las cosas y redes de sensores",
@@ -453,28 +473,32 @@
       "date": "2024-12",
       "credentialId": "126399084",
       "expirationDate": "2027-12",
-      "type": "High Specialty Certificate"
+      "type": "High Specialty Certificate",
+      "showInPdf": false
     },
     {
       "name": "Introduction to HTML5",
       "issuer": "University of Michigan",
       "date": "2021",
       "url": "https://www.coursera.org/account/accomplishments/certificate/32QWSABAM7EX",
-      "type": "Online Course"
+      "type": "Online Course",
+      "showInPdf": false
     },
     {
       "name": "Introduction to Git",
       "issuer": "Datacamp",
       "date": "2021",
       "url": "https://www.datacamp.com/statement-of-accomplishment/course/843b5ed460f50c0f94eade6cb4acabda0c8a1fa8",
-      "type": "Online Course"
+      "type": "Online Course",
+      "showInPdf": false
     },
     {
       "name": "MongoDB Basics",
       "issuer": "MongoDB University",
       "date": "2021",
       "description": "Fundamentals of NoSQL database design, CRUD operations, and aggregation pipelines",
-      "type": "Online Course"
+      "type": "Online Course",
+      "showInPdf": false
     },
     {
       "name": "Database Design",
@@ -482,7 +506,8 @@
       "date": "2021-04",
       "credentialId": "18563296",
       "description": "Relational database design principles, normalization, and SQL optimization",
-      "type": "Online Course"
+      "type": "Online Course",
+      "showInPdf": false
     },
     {
       "name": "Introduction to SQL",
@@ -490,14 +515,16 @@
       "date": "2020-10",
       "credentialId": "16515577",
       "description": "SQL fundamentals, query writing, and database manipulation",
-      "type": "Online Course"
+      "type": "Online Course",
+      "showInPdf": false
     },
     {
       "name": "High Level Efficiency - An approach to Julia language",
       "issuer": "UNAM",
       "date": "2020",
       "description": "High-performance scientific computing using Julia for numerical analysis and parallel processing",
-      "type": "Course/Workshop"
+      "type": "Course/Workshop",
+      "showInPdf": false
     },
     {
       "name": "A First Step Towards SAP HANA Query Optimization",
@@ -505,7 +532,8 @@
       "date": "2020-12",
       "credentialId": "openSAP",
       "description": "In-memory database optimization techniques and query performance tuning",
-      "type": "Online Course"
+      "type": "Online Course",
+      "showInPdf": false
     },
     {
       "name": "English Certificate C2 Proficient",
@@ -513,20 +541,33 @@
       "date": "2020-04",
       "credentialId": "EF SET score C2 PROFICIENT",
       "description": "C2 level proficiency in English (highest level in CEFR)",
-      "type": "Language Certificate"
+      "type": "Language Certificate",
+      "showInPdf": false
     },
     {
       "name": "Heat transfer at the nanoscale",
       "issuer": "Institute of Physics, UNAM",
       "date": "2019",
       "description": "Advanced topics in nanoscale thermal transport and measurement techniques",
-      "type": "Workshop"
+      "type": "Workshop",
+      "showInPdf": false
     }
   ],
   "skills": {
     "languages": ["Python", "SQL", "R", "Julia", "C++", "MATLAB", "Fortran"],
+    "genAI": [
+      "Amazon Bedrock",
+      "Bedrock AgentCore",
+      "Strands Agents",
+      "RAG",
+      "Agent evaluation & observability",
+      "Multi-agent orchestration",
+      "LLM governance"
+    ],
     "cloudAndMLOps": [
       "AWS (SageMaker, EMR, Lambda, Glue)",
+      "Terraform",
+      "CI/CD",
       "Airflow",
       "Docker",
       "Kubernetes",
@@ -550,7 +591,12 @@
     ],
     "visualization": ["Matplotlib", "Seaborn", "Plotly", "D3.js"],
     "tools": ["Git", "Linux", "Raspberry Pi", "Cloudflare"],
-    "design": ["Adobe Illustrator", "Photoshop", "After Effects", "Premier"]
+    "design": [
+      "Adobe Illustrator",
+      "Photoshop",
+      "After Effects",
+      "Premiere Pro"
+    ]
   },
   "leadership": [
     {
@@ -574,37 +620,43 @@
         "Participated in intercollegiate debate competitions representing UNAM",
         "Developed critical thinking and public speaking skills through regular practice sessions",
         "Collaborated with team members to research and prepare arguments on economic and social topics"
-      ]
+      ],
+      "showInPdf": false
     },
     {
       "role": "Debate Workshop",
       "organization": "Law Faculty, UNAM",
       "period": "2020-2",
-      "description": "Advanced debate techniques, argumentation theory, and competitive debate formats"
+      "description": "Advanced debate techniques, argumentation theory, and competitive debate formats",
+      "showInPdf": false
     },
     {
       "role": "Oratory Workshop",
       "organization": "Law Faculty, UNAM",
       "period": "2019-1",
-      "description": "Public speaking fundamentals, speech construction, and persuasive communication techniques"
+      "description": "Public speaking fundamentals, speech construction, and persuasive communication techniques",
+      "showInPdf": false
     },
     {
       "role": "XII Model of United Nations",
       "organization": "Mexican Congress of the Union",
       "period": "2018",
-      "description": "Represented a UN member state in diplomatic simulations, negotiating resolutions on global issues"
+      "description": "Represented a UN member state in diplomatic simulations, negotiating resolutions on global issues",
+      "showInPdf": false
     },
     {
       "role": "Model of United Nations, ULAMUN X",
       "organization": "Latinoamerican University",
       "period": "2018",
-      "description": "Earned Special Mention for outstanding diplomatic performance and negotiation skills"
+      "description": "Earned Special Mention for outstanding diplomatic performance and negotiation skills",
+      "showInPdf": false
     },
     {
       "role": "Debate Competition: UNAMESA de Debate",
       "organization": "Economics Faculty, UNAM",
       "period": "2019",
-      "description": "Competed in formal debate tournament focusing on economic policy and social issues"
+      "description": "Competed in formal debate tournament focusing on economic policy and social issues",
+      "showInPdf": false
     }
   ],
   "publications": [
@@ -656,7 +708,8 @@
     {
       "title": "Special Mention - Model of United Nations, ULAMUN X",
       "organization": "Latinoamerican University",
-      "year": 2018
+      "year": 2018,
+      "showInPdf": false
     },
     {
       "title": "3rd Place - Experimental Physics Demonstration - Area of Kinematics and Dynamics",
@@ -671,7 +724,8 @@
           "name": "Participation Diploma",
           "url": "https://drive.google.com/file/d/0B54bk03wh2NUbGhpOWcxdnQwY1k/view?usp=sharing&resourcekey=0-BTtz8ibEI_-reqhwIIuI1Q"
         }
-      ]
+      ],
+      "showInPdf": false
     }
   ],
   "languages": [
@@ -681,7 +735,7 @@
     },
     {
       "name": "English",
-      "level": "Fluent",
+      "level": "Fluent (C2, EF SET)",
       "certifications": [
         {
           "name": "TOEFL",
@@ -762,7 +816,7 @@
     ]
   },
   "metadata": {
-    "version": "2.1.1",
+    "version": "2.2.0",
     "lastUpdated": "2026-12-10",
     "source": "Astro portfolio site",
     "templateOptions": {
