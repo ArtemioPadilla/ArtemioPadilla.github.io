@@ -7,6 +7,7 @@ export interface CVName {
 export interface CVContact {
   phone?: string;
   email: string;
+  website?: string;
   linkedin?: string;
   github?: string;
   orcid?: string;
@@ -16,6 +17,8 @@ export interface CVContact {
 
 export interface CVSummary {
   brief: string;
+  /** 2–3 sentence pitch used at the top of the PDF exports. */
+  resume?: string;
   tagline?: string;
   full?: string;
   connection?: string;
@@ -43,6 +46,11 @@ export interface ExperienceHighlight {
   priority?: number;
 }
 
+/** Optional flag on list items: set to false to keep an item on the web CV but out of the PDF exports. */
+export interface PdfVisibility {
+  showInPdf?: boolean;
+}
+
 export interface Experience {
   id: string;
   title: string;
@@ -52,6 +60,8 @@ export interface Experience {
   endDate: string | null;
   current?: boolean;
   highlights: ExperienceHighlight[];
+  /** Early, less relevant roles: condensed to one line in the full PDF, omitted from the resumes. */
+  earlyCareer?: boolean;
 }
 
 export interface Project {
@@ -62,7 +72,7 @@ export interface Project {
   type?: string;
 }
 
-export interface Education {
+export interface Education extends PdfVisibility {
   degree: string;
   institution: string;
   startDate?: string | null;
@@ -73,7 +83,7 @@ export interface Education {
   achievement?: string | null;
 }
 
-export interface Certification {
+export interface Certification extends PdfVisibility {
   name: string;
   issuer?: string;
   date: string;
@@ -86,6 +96,7 @@ export interface Certification {
 
 export interface Skills {
   languages: string[];
+  genAI?: string[];
   cloudAndMLOps?: string[];
   databases?: {
     relational?: string[];
@@ -98,7 +109,7 @@ export interface Skills {
   design?: string[];
 }
 
-export interface LeadershipRole {
+export interface LeadershipRole extends PdfVisibility {
   role: string;
   organization: string;
   period: string;
@@ -122,7 +133,7 @@ export interface AwardCertificate {
   url?: string;
 }
 
-export interface Award {
+export interface Award extends PdfVisibility {
   title: string;
   organization?: string;
   description?: string;

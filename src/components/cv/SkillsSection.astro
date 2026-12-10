@@ -14,6 +14,7 @@ interface SkillCategory {
 
 const categories: SkillCategory[] = [
   { label: "Languages", items: skills.languages },
+  ...(skills.genAI ? [{ label: "Generative AI & Agents", items: skills.genAI }] : []),
   ...(skills.cloudAndMLOps ? [{ label: "Cloud & MLOps", items: skills.cloudAndMLOps }] : []),
   ...(skills.databases?.relational ? [{ label: "Relational Databases", items: skills.databases.relational }] : []),
   ...(skills.databases?.nosql ? [{ label: "NoSQL Databases", items: skills.databases.nosql }] : []),
