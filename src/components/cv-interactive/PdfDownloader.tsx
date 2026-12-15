@@ -30,13 +30,13 @@ export default function PdfDownloader({ cvData }: Props) {
   };
 
   return (
-    <div style={{ position: "fixed", bottom: "30px", right: "30px", zIndex: 1000 }}>
+    <div style={{ position: "relative" }}>
       {/* Dropdown menu */}
       {open && (
         <div
           style={{
             position: "absolute",
-            bottom: "70px",
+            bottom: "68px",
             right: "0",
             background: "white",
             minWidth: "220px",
@@ -86,8 +86,8 @@ export default function PdfDownloader({ cvData }: Props) {
         disabled={generating !== null}
         aria-label="Download PDF options"
         style={{
-          width: "60px",
-          height: "60px",
+          width: "56px",
+          height: "56px",
           borderRadius: "50%",
           backgroundColor: generating ? "#6c757d" : "#007bff",
           color: "white",

@@ -100,12 +100,18 @@ const structuredData = jsonLd ?? defaultJsonLd;
     <!-- Global search (Cmd+K / Ctrl+K) -->
     <SearchProvider />
 
+    <!-- Floating action stack: page-specific buttons (slot "fab") sit above the
+         global ones, so they can never overlap. Nothing inside sets its own
+         fixed position. -->
+    <div id="fab-stack" class="fixed right-6 bottom-8 z-50 flex flex-col items-center gap-3">
+    <slot name="fab" />
+
     <!-- Feedback button -->
     <a
       href="https://github.com/ArtemioPadilla/ArtemioPadilla.github.io/issues/new/choose"
       target="_blank"
       rel="noopener noreferrer"
-      class="fixed right-6 bottom-20 z-50 flex h-10 w-10 items-center justify-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-muted)] shadow-lg transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] hover:shadow-[0_0_16px_rgba(52,211,153,0.15)]"
+      class="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-muted)] shadow-lg transition-all duration-300 hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] hover:shadow-[0_0_16px_rgba(52,211,153,0.15)]"
       aria-label="Send feedback"
       title="Send feedback"
     >
@@ -117,7 +123,7 @@ const structuredData = jsonLd ?? defaultJsonLd;
     <!-- Scroll-to-top button -->
     <button
       id="scroll-top"
-      class="fixed right-6 bottom-8 z-50 flex h-10 w-10 items-center justify-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-muted)] opacity-0 shadow-lg transition-all duration-300 hover:border-[var(--color-primary)] hover:text-[var(--color-heading)] hover:shadow-[0_0_16px_rgba(79,143,247,0.15)]"
+      class="flex h-10 w-10 items-center justify-center rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-text-muted)] opacity-0 shadow-lg transition-all duration-300 hover:border-[var(--color-primary)] hover:text-[var(--color-heading)] hover:shadow-[0_0_16px_rgba(79,143,247,0.15)]"
       style="pointer-events: none; transform: translateY(12px);"
       aria-label="Scroll to top"
     >
@@ -125,6 +131,7 @@ const structuredData = jsonLd ?? defaultJsonLd;
         <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7" />
       </svg>
     </button>
+    </div>
 
     <!-- Service worker registration -->
     <script is:inline>

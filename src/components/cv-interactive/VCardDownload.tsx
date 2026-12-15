@@ -43,12 +43,8 @@ export default function VCardDownload({ personal }: Props) {
       title="Download vCard"
       aria-label="Download vCard"
       style={{
-        position: "fixed",
-        bottom: "100px",
-        right: "30px",
-        zIndex: 1000,
-        width: "48px",
-        height: "48px",
+        width: "44px",
+        height: "44px",
         borderRadius: "50%",
         backgroundColor: "#28a745",
         color: "white",
