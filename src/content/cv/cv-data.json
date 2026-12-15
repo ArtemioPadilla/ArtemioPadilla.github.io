@@ -20,7 +20,7 @@
     "profileImage": "https://avatars.githubusercontent.com/u/58867702?s=400&u=d7a94bffbddcf21bb4ae8b3cec7cdce4c43e4836&v=4",
     "summary": {
       "brief": "I'm a Mexican engineer who designs AI systems and the platforms that keep them reliable in production.",
-      "resume": "AI Systems Architect with 4+ years taking machine learning and generative AI from prototype to production in financial services and digital marketplaces. At the AWS GenAI Innovation Center (LATAM), I architect agentic systems on Bedrock AgentCore and Strands, plus the evaluation platforms that gate their releases. Before AWS, I led the productionization of 9 analytical models (collections scoring, loan estimation) at Círculo de Crédito, cutting deployment time from 2+ quarters to under one. M.Sc. in Applied AI (Tec de Monterrey) and a physics background in nanoscience research.",
+      "resume": "AI Systems Architect with 4+ years taking machine learning and generative AI from prototype to production in financial services and digital marketplaces. At the AWS GenAI Innovation Center (LATAM), I architect agentic systems on Bedrock AgentCore and Strands, plus the evaluation platforms that gate their releases, and launched SMART, an open-source WhatsApp agent toolkit, on AWS Labs. Before AWS, I led the productionization of 9 analytical models (collections scoring, loan estimation) at Círculo de Crédito, cutting deployment time from 2+ quarters to under one. M.Sc. in Applied AI (Tec de Monterrey) and a physics background in nanoscience research.",
       "tagline": "From atomic force microscopy to autonomous agents: I've scaled from nanometers to production AI.",
       "full": "With a background in nanoscience research (STM/AFM/Raman spectroscopy) and a peer-reviewed publication, I learned the discipline of working at 10⁻⁹ meters in ultra-high vacuum. Today, I apply the same rigor to AI systems—designing agentic architectures that scale reliably from prototype to production.",
       "connection": "The connection? Both are exercises in complex systems—obsessive care with signal-to-noise ratios, drift compensation, and reproducibility. Debugging a non-deterministic agent in production feels like aligning a scanning tunneling microscope, except the emergent behavior is the system's and not the instrument's.",
@@ -45,48 +45,53 @@
       "current": true,
       "highlights": [
         {
+          "text": "Launched SMART (Social Messaging Agent Runtime Toolkit) as open source on AWS Labs: build, ship and operate WhatsApp AI agents on Bedrock AgentCore, with the toolkit owning the channel layer so teams bring only their agent; won Amazon Mexico's annual Town Hall award, “IA a la Mexicana”, for it",
+          "metrics": {},
+          "priority": 1
+        },
+        {
           "text": "Tech lead and sole architect on one of three consecutive enterprise engagements across financial services and automotive marketplaces, architect on the other two — all three launched to production",
           "metrics": {
             "engagements": 3,
             "productionLaunches": 3
           },
-          "priority": 1
+          "priority": 2
         },
         {
           "text": "Built an agentic evaluation platform into a bank's CI/CD, refactoring it onto Bedrock AgentCore evaluations to cut client total cost of ownership, and adding custom invokers plus statistical variance analysis on agent user journeys",
           "metrics": {},
-          "priority": 2
+          "priority": 3
         },
         {
           "text": "Delivered the agentic auto-scheduler infrastructure and backend for a Mexican financial institution's vehicle marketplace using Bedrock AgentCore, Strands, and end-to-end Terraform IaC; delivery quality earned the team a Leadership Principle award",
           "metrics": {},
-          "priority": 3
+          "priority": 4
         },
         {
           "text": "Took a WhatsApp agentic assistant for consumer vehicle listings from kickoff to live in 6 weeks for a Brazilian marketplace — as the only engineer who knew the underlying reusable asset, then enabled the rest of the team to work on it autonomously",
           "metrics": {
             "timeToLaunch": "6 weeks"
           },
-          "priority": 4
+          "priority": 5
         },
         {
           "text": "Co-built Easy AWS Slides, a ProServe-wide reusable asset that generates customer-ready decks from a context brief; championed to 14 VPs and Directors by a Principal Technologist and featured in an internal Broadcast video",
           "metrics": {
             "leadersReached": 14
           },
-          "priority": 5
+          "priority": 6
         },
         {
           "text": "GenAI Innovation Center — LATAM: architect and deliver production generative AI systems for enterprise customers on a rapid 45-day POC-to-production model",
           "metrics": {},
-          "priority": 6
+          "priority": 7
         },
         {
           "text": "Speaker at two internal Tech Exchange sessions on the Intelligent Document Processing accelerator and the agentic WhatsApp reusable asset, driving cross-team adoption of both",
           "metrics": {
             "sessions": 2
           },
-          "priority": 7
+          "priority": 8
         }
       ]
     },
@@ -373,6 +378,13 @@
     }
   ],
   "projects": [
+    {
+      "name": "SMART: Social Messaging Agent Runtime Toolkit",
+      "description": "Open-source toolkit on AWS Labs to build, ship and operate WhatsApp AI agents on Amazon Bedrock AgentCore. It owns the channel layer (webhooks, media, per-user memory, scheduled messages) so teams bring only their agent; deployed end to end with Terraform.",
+      "url": "https://github.com/awslabs/social-messaging-agent-runtime-toolkit",
+      "year": "2026",
+      "type": "Open Source (AWS Labs)"
+    },
     {
       "name": "Portfolio Management Strategy Simulator",
       "description": "Simulator for portfolio-selection strategies using ranking functions; includes multiple optimization techniques and ranking strategies",
@@ -678,6 +690,12 @@
   ],
   "awards": [
     {
+      "title": "“IA a la Mexicana” — Amazon Mexico annual Town Hall award",
+      "organization": "Amazon Mexico",
+      "description": "For SMART, the open-source toolkit for WhatsApp AI agents on AWS Labs",
+      "year": 2026
+    },
+    {
       "title": "3rd Place - UN Youth Hackathon 2021 - General Award",
       "year": 2021,
       "certificates": [
@@ -810,14 +828,19 @@
     ],
     "nextGoals": [
       {
-        "goal": "Publish on Agentic Evaluation in Production",
-        "targetDate": "2026-12"
+        "goal": "Publish on generative AI in production: agents, evaluation and deployment"
+      },
+      {
+        "goal": "Earn AWS certifications"
+      },
+      {
+        "goal": "Earn a Claude certification from Anthropic"
       }
     ]
   },
   "metadata": {
-    "version": "2.2.0",
-    "lastUpdated": "2026-12-10",
+    "version": "2.3.0",
+    "lastUpdated": "2026-12-15",
     "source": "Astro portfolio site",
     "templateOptions": {
       "formats": {

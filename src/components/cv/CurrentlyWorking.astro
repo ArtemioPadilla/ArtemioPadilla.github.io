@@ -1,5 +1,6 @@
 ---
 import type { CurrentlyWorkingOn } from "@/types/cv";
+import { formatDate } from "@/utils/date-formatter";
 
 interface Props {
   data: CurrentlyWorkingOn;
@@ -105,7 +106,9 @@ const { data } = Astro.props;
               <span class="mt-1 w-1.5 h-1.5 rounded-full bg-accent flex-shrink-0"></span>
               <div>
                 <p class="text-text text-sm font-medium">{item.goal}</p>
-                <p class="text-text-muted text-xs">Target: {item.targetDate}</p>
+                {item.targetDate && (
+                  <p class="text-text-muted text-xs">Target: {formatDate(item.targetDate)}</p>
+                )}
               </div>
             </div>
           ))}
