@@ -24,13 +24,15 @@ const githubRepos = await fetchGitHubRepos();
 
 <CvLayout>
   <!-- Interactive islands (client-side only) -->
-  <PdfDownloader cvData={cvData} client:load />
   <CopyToClipboard
     email={cvData.personal.contact.email}
     phone={cvData.personal.contact.phone}
     client:visible
   />
-  <VCardDownload personal={cvData.personal} client:idle />
+  <Fragment slot="fab">
+    <VCardDownload personal={cvData.personal} client:idle />
+    <PdfDownloader cvData={cvData} client:load />
+  </Fragment>
   <AboutSection personal={cvData.personal} />
 
   <hr class="cv-divider" />
