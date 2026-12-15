@@ -174,7 +174,7 @@ export interface LearningTopic {
 
 export interface NextGoal {
   goal: string;
-  targetDate: string;
+  targetDate?: string;
 }
 
 export interface CurrentlyWorkingOn {
